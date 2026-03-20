@@ -6,7 +6,7 @@
 
 ## 목표 요약
 
-카메라 용어 레퍼런스 카드를 드래그 앤 드롭으로 조합해 AI 이미지 프롬프트를 자동 생성하는 웹앱. New Image / Edit Image 두 모드로 나뉘며, Edit 모드는 Hailuo Angles 2.0과 동일한 Rotation · Tilt · Zoom 파라미터를 슬라이더로 제어한다.
+카메라 용어 레퍼런스 카드를 드래그 앤 드롭으로 조합해 AI 이미지 프롬프트를 자동 생성하는 웹앱. New Image / Edit Image 두 모드로 나뉘며, Edit 모드는 Rotation · Tilt · Zoom 파라미터를 슬라이더로 제어한다.
 
 ---
 
